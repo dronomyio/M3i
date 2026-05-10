@@ -1,0 +1,18 @@
+Solve for the probability of a catastrophic depeg event for an overcollateralized stablecoin (e.g., DAI) backed by a portfolio of volatile crypto assets, specifically where the collateral assets exhibit extreme tail dependence modeled by a Clayton copula.
+
+KNOWN FACTS (do not re-prove these):
+- Overcollateralized stablecoins maintain their peg via liquidation mechanisms.
+- If collateral value drops faster than liquidators can process, the system becomes undercollateralized (depeg).
+- Crypto assets exhibit high tail dependence (they all crash together).
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly use the Clayton copula to model the joint distribution of the collateral asset drops.
+- The model must incorporate the finite capacity of the liquidation market (liquidity constraints during a crash).
+- You must derive an analytical or tight asymptotic bound for the depeg probability.
+
+FORBIDDEN APPROACHES:
+- Do not assume the collateral assets are independent or jointly Gaussian.
+- Do not assume infinite liquidation capacity.
+- Do not ignore the specific liquidation penalty and collateralization ratio parameters.
+
+Begin your proof attempt by defining the joint survival function of the collateral assets using the Clayton copula.

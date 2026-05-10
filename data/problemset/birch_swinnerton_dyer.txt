@@ -1,0 +1,1 @@
+Prove the Birch and Swinnerton-Dyer Conjecture: For an elliptic curve E over Q, the Taylor expansion of L(E, s) at s=1 has the form c(s-1)^r + higher order terms, where r is the rank of E(Q).

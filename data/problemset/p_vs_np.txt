@@ -1,0 +1,1 @@
+Determine whether P = NP. That is, if a solution to a problem can be verified in polynomial time, can it also be found in polynomial time?

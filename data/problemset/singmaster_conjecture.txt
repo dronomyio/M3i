@@ -1,0 +1,1 @@
+Prove Singmaster's Conjecture: There is a finite upper bound on the multiplicities of the entries greater than 1 in Pascal's triangle.

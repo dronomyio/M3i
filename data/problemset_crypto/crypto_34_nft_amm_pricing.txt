@@ -1,0 +1,18 @@
+Derive the optimal bonding curve for an NFT Automated Market Maker (e.g., Sudoswap), specifically for a collection of NFTs with heterogeneous, unobservable traits, where the AMM only quotes a floor price and buyers can select any NFT in the pool.
+
+KNOWN FACTS (do not re-prove these):
+- NFT AMMs typically treat all NFTs in a pool as fungible (floor NFTs).
+- If the AMM prices all NFTs equally, informed buyers will "snipe" the NFTs with rare traits (adverse selection).
+- The bonding curve dictates how the floor price changes as NFTs are bought or sold.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the distribution of trait values within the pool.
+- The proof must derive a pricing mechanism or bonding curve adjustment that mitigates the adverse selection from trait sniping.
+- You must balance the LP's desire for trading volume against the loss of rare NFTs.
+
+FORBIDDEN APPROACHES:
+- Do not assume all NFTs are perfectly identical in value.
+- Do not propose an off-chain oracle for every single trait (the solution must be an AMM mechanism).
+- Do not ignore the discrete nature of NFTs (you cannot buy 0.5 of an NFT).
+
+Begin your proof attempt by modeling the buyer's optimal stopping problem when inspecting the pool's inventory.

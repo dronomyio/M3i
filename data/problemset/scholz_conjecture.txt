@@ -1,0 +1,1 @@
+Prove the Scholz Conjecture: The length of the shortest addition chain producing 2^n - 1 is at most n - 1 plus the length of the shortest addition chain producing n.

@@ -1,0 +1,1 @@
+Prove Newman's Conjecture: The partition function p(n) satisfies any arbitrary congruence infinitely often.

@@ -1,0 +1,1 @@
+Prove that certain 'small' Diophantine equations have infinitely many solutions.

@@ -1,0 +1,18 @@
+Derive the optimal dynamic portfolio allocation for a cash-and-carry arbitrageur trading spot vs. perpetual futures, focusing on the specific case where the funding rate follows a CIR process and the arbitrageur faces a strict collateral liquidation boundary at a 5% margin ratio.
+
+KNOWN FACTS (do not re-prove these):
+- The funding rate anchors the perpetual price to the spot price.
+- Cash-and-carry involves long spot, short perp, and collecting the funding rate.
+- Crypto exchanges auto-liquidate positions when margin falls below the maintenance margin.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly include the probability of hitting the liquidation boundary in the objective function.
+- The optimal position size must dynamically scale with the distance to the liquidation boundary.
+- The model must account for the stochastic volatility of the spot price.
+
+FORBIDDEN APPROACHES:
+- Do not assume infinite capital or ignore the margin constraint.
+- Do not treat the funding rate as a deterministic constant.
+- Do not use a static position sizing model (e.g., Kelly criterion without dynamic adjustment).
+
+Begin your proof attempt by setting up the wealth dynamics with the explicit margin constraint and CIR funding rate.

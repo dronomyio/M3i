@@ -1,0 +1,1 @@
+Prove or disprove the Collatz Conjecture: For any positive integer n, the sequence defined by n_new = n/2 if n is even, and n_new = 3n+1 if n is odd, will always eventually reach 1.

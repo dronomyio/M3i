@@ -1,0 +1,1 @@
+Prove the existence of Yang-Mills theory and the mass gap: For any compact simple gauge group G, a quantum Yang-Mills theory exists on R^4 and has a strictly positive mass gap.

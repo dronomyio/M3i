@@ -1,0 +1,1 @@
+Prove Frankl's union-closed sets conjecture: For any finite union-closed family of finite sets, other than the family consisting only of the empty set, there exists an element that belongs to at least half of the sets in the family.

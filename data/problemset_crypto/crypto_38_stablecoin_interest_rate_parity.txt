@@ -1,0 +1,18 @@
+Derive the Uncovered Interest Rate Parity (UIP) condition for decentralized stablecoins (e.g., USDC vs. DAI), specifically explaining the persistent yield spread between them in DeFi lending markets as a function of their relative smart contract risk and depeg probability.
+
+KNOWN FACTS (do not re-prove these):
+- In traditional finance, UIP relates interest rate differentials to expected exchange rate changes.
+- USDC and DAI are both pegged to $1, but often have different lending rates on Aave/Compound.
+- DAI is backed by crypto collateral and has higher smart contract complexity than USDC.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the yield spread as a combination of a default intensity (smart contract risk) and a depeg severity.
+- The proof must derive the equilibrium lending rates assuming risk-neutral arbitrageurs.
+- You must account for the collateralization ratios required to borrow each asset.
+
+FORBIDDEN APPROACHES:
+- Do not assume the stablecoins are perfectly risk-free.
+- Do not ignore the cost of capital required for overcollateralized borrowing.
+- Do not assume the peg is permanent and unbreakable.
+
+Begin your proof attempt by setting up the no-arbitrage condition for a portfolio that borrows USDC to lend DAI.

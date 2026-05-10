@@ -1,0 +1,1 @@
+Prove the Erdős-Faber-Lovász conjecture: If k complete graphs, each having exactly k vertices, have the property that every pair of complete graphs has at most one shared vertex, then the union of the graphs can be colored with k colors.

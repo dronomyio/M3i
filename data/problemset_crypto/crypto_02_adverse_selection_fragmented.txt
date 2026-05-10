@@ -1,0 +1,18 @@
+Derive the optimal routing and quoting strategy for a market maker facing informed flow across 3 fragmented exchanges (e.g., Binance, Bybit, OKX) with different latency profiles, specifically where venue 1 has 5ms latency, venue 2 has 20ms, and venue 3 has 50ms.
+
+KNOWN FACTS (do not re-prove these):
+- Glosten-Milgrom models adverse selection with informed and uninformed traders.
+- Latency arbitrage occurs when informed traders hit stale quotes on slower venues.
+- The probability of a toxic fill increases with venue latency.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- The model must explicitly include the cross-venue correlation of informed order arrivals.
+- You must derive the optimal asymmetric skew for quotes on venues 2 and 3 conditional on a fill on venue 1.
+- Inventory must be tracked globally across all 3 venues.
+
+FORBIDDEN APPROACHES:
+- Do not treat the 3 venues as independent single-venue problems.
+- Do not ignore the latency differential in the adverse selection probability.
+- Do not assume infinite liquidity on any venue.
+
+Begin your proof attempt by defining the joint probability distribution of informed order arrivals across the 3 venues.

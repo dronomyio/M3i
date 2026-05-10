@@ -1,0 +1,18 @@
+Solve for the optimal strategy to extract cross-chain MEV between an L1 (Ethereum) and an L2 (Arbitrum), specifically where the state of the L2 depends on the L1 state with a deterministic delay of T blocks, but the L2 sequencer can reorder transactions within the L2 block.
+
+KNOWN FACTS (do not re-prove these):
+- Cross-chain MEV often involves atomic or near-atomic execution across multiple domains.
+- Information asymmetry exists because the L1 state is public but the L2 mempool may be private.
+- The L2 sequencer has a monopoly on ordering within the L2.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the probability of execution failure due to the T-block delay.
+- The optimization must find the optimal bid on L1 and the optimal bribe to the L2 sequencer.
+- You must prove the conditions under which the cross-chain arbitrage is risk-free versus statistical.
+
+FORBIDDEN APPROACHES:
+- Do not assume execution is perfectly atomic across L1 and L2.
+- Do not ignore the cost of capital locked on both chains.
+- Do not assume the L2 sequencer is honest or neutral.
+
+Begin your proof attempt by defining the joint state space of the L1 and L2 order books at time t.

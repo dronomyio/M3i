@@ -1,0 +1,18 @@
+Derive the theoretical cost of manipulating a Time-Weighted Average Price (TWAP) oracle (e.g., Uniswap V2 TWAP) over a window of T blocks, specifically accounting for the arbitrageurs who will trade against the manipulator to restore the true price.
+
+KNOWN FACTS (do not re-prove these):
+- TWAP oracles are manipulated by pushing the spot price away from the true price and holding it there.
+- The cost of manipulation is the loss incurred by trading at bad prices against arbitrageurs.
+- The TWAP is calculated as the arithmetic mean of the spot prices at each block.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the CFMM invariant to calculate the cost of moving the spot price.
+- The model must include the continuous action of arbitrageurs who trade back towards the true price between blocks.
+- You must find the optimal manipulation trajectory that minimizes the total cost to achieve a target TWAP distortion.
+
+FORBIDDEN APPROACHES:
+- Do not assume the manipulator can hold the price without continuous capital injection.
+- Do not ignore the CFMM slippage.
+- Do not assume the true external market price changes during the manipulation window.
+
+Begin your proof attempt by defining the cost function for a single-block price manipulation and integrating over T blocks.

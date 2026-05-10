@@ -1,0 +1,18 @@
+Prove the welfare implications of an MEV redistribution mechanism (e.g., MEV-Share) that auctions the right to execute a user's transaction and refunds a portion of the winning bid to the user, specifically analyzing whether this mechanism increases or decreases the total volume of toxic flow.
+
+KNOWN FACTS (do not re-prove these):
+- Users generate MEV by submitting transactions with high slippage tolerance.
+- MEV-Share allows searchers to bid on these transactions, returning value to the user.
+- If users know they will be refunded, they might submit more transactions or use higher slippage.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the user's utility function, including the expected refund.
+- The proof must analyze the equilibrium slippage tolerance chosen by the user under this mechanism.
+- You must determine if the mechanism inadvertently incentivizes more toxic (informed) trading.
+
+FORBIDDEN APPROACHES:
+- Do not assume the user's behavior is static and independent of the mechanism.
+- Do not ignore the information leakage to searchers during the auction process.
+- Do not assume 100% of the MEV is captured and refunded.
+
+Begin your proof attempt by defining the user's optimization problem for choosing their slippage tolerance given the expected auction refund.

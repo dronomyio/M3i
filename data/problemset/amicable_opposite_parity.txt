@@ -1,0 +1,1 @@
+Determine if there are any pairs of amicable numbers which have opposite parity.

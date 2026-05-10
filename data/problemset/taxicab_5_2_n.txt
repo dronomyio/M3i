@@ -1,0 +1,1 @@
+Determine if any Taxicab(5, 2, n) numbers exist for n > 1.

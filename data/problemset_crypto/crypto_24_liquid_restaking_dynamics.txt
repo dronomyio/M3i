@@ -1,0 +1,18 @@
+Derive the equilibrium yield for a Liquid Restaking Token (LRT, e.g., EigenLayer), specifically where the restaked assets are subject to multiple independent slashing conditions (e.g., data availability, oracle, bridge) modeled as independent Poisson processes.
+
+KNOWN FACTS (do not re-prove these):
+- Restaking allows the same collateral (ETH or LST) to secure multiple Actively Validated Services (AVSs).
+- Each AVS offers an additional yield but introduces an additional slashing risk.
+- The total slashing risk is not simply additive due to correlation and protocol caps.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the joint distribution of the slashing events.
+- The equilibrium yield must balance the expected AVS rewards against the expected slashing losses and the risk premium demanded by investors.
+- You must derive the optimal number of AVSs to opt into.
+
+FORBIDDEN APPROACHES:
+- Do not assume slashing events are impossible or have zero probability.
+- Do not ignore the risk aversion of the restakers (use a specific utility function).
+- Do not assume the yields from different AVSs are identical.
+
+Begin your proof attempt by defining the expected utility of the restaker facing N independent Poisson slashing risks.

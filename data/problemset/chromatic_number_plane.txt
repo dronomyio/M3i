@@ -1,0 +1,1 @@
+Find the exact chromatic number of the plane (the Hadwiger-Nelson problem): What is the minimum number of colors required to color the points of the plane such that no two points at distance 1 have the same color?

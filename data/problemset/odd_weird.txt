@@ -1,0 +1,1 @@
+Determine if any odd weird numbers exist.

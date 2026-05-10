@@ -1,0 +1,18 @@
+Prove the optimality of the Curve Stableswap invariant (A * n^n * sum(x_i) + D = A * D * n^n + D^(n+1) / (n^n * prod(x_i))) for trading pegged assets, specifically by showing it minimizes the expected slippage for uninformed traders under a mean-reverting price process.
+
+KNOWN FACTS (do not re-prove these):
+- The Stableswap invariant interpolates between a constant sum (zero slippage) and a constant product (infinite liquidity).
+- The amplification parameter A controls the width of the low-slippage region.
+- Pegged assets (e.g., USDC/USDT) exhibit mean-reverting prices around 1.0.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly define the expected slippage cost for a trader given the invariant.
+- The proof must optimize the parameter A given the variance and mean-reversion speed of the price process.
+- You must compare the expected slippage to a standard constant product invariant.
+
+FORBIDDEN APPROACHES:
+- Do not simply state the Curve formula; you must prove its optimality for the given price process.
+- Do not assume the price never deviates from 1.0.
+- Do not ignore the inventory risk of the LPs when the price deviates.
+
+Begin your proof attempt by setting up the expected slippage integral over the stationary distribution of the mean-reverting price process.

@@ -1,0 +1,18 @@
+Derive the rigorous upper bound for Impermanent Loss (IL) and Loss Versus Rebalancing (LVR) for an LP in a Constant Product Market Maker (CPMM) under jump-diffusion price dynamics, specifically where the asset price follows a Merton jump-diffusion model with jump intensity λ = 10 per day.
+
+KNOWN FACTS (do not re-prove these):
+- For geometric Brownian motion (GBM), LVR is proportional to the variance of the price path (Milionis et al.).
+- IL in a CPMM for a price ratio change k is 2*sqrt(k)/(1+k) - 1.
+- Jump-diffusion models better capture crypto flash crashes than pure GBM.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly integrate the jump component into the continuous-time LVR formulation.
+- The bound must account for the discrete nature of arbitrageur block trades during jumps.
+- The portfolio value must be compared to a continuously rebalanced benchmark.
+
+FORBIDDEN APPROACHES:
+- Do not use the standard GBM LVR formula without modifying it for jumps.
+- Do not assume arbitrageurs trade continuously during a price jump.
+- Do not ignore the convexity cost of the CPMM curve.
+
+Begin your proof attempt by defining the wealth process of the LP under the jump-diffusion price measure.

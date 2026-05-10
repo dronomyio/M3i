@@ -1,0 +1,1 @@
+Prove a tight lower bound on Ramsey numbers for a class of off-diagonal book graphs.

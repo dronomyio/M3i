@@ -1,0 +1,1 @@
+Construct an (n, q, r)-Steiner system with n > q > r > 5, r < 10, and n < 200.

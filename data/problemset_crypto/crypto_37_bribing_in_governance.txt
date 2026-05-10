@@ -1,0 +1,18 @@
+Solve for the optimal bribing strategy in a decentralized governance protocol (e.g., Curve gauge voting) where multiple protocols compete to buy votes to direct token emissions to their respective pools, specifically formulating this as a Colonel Blotto game with budget constraints.
+
+KNOWN FACTS (do not re-prove these):
+- Protocols bribe voters (e.g., via Votium) to vote for their pool.
+- Winning votes directs inflation rewards to the pool, increasing its liquidity.
+- Bribing is a competitive auction where the highest total bribe attracts the most votes.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the game as a multi-battlefield Colonel Blotto game.
+- The solution must provide the equilibrium bidding distributions for the competing protocols.
+- You must account for the diminishing marginal returns of additional liquidity.
+
+FORBIDDEN APPROACHES:
+- Do not assume complete information about opponents' budgets if they are private.
+- Do not use a simple linear proportional model without proving it is an equilibrium.
+- Do not ignore the budget constraints of the bribing protocols.
+
+Begin your proof attempt by defining the payoff functions for the protocols across the multiple gauge battlefields.

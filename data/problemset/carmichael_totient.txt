@@ -1,0 +1,1 @@
+Prove Carmichael's Totient Function Conjecture: For every positive integer n, there exists at least one other integer m != n such that phi(m) = phi(n), where phi is Euler's totient function.

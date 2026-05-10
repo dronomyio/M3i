@@ -1,0 +1,19 @@
+Derive the optimal batching strategy for a ZK-Rollup operator, specifically balancing the fixed cost of generating a zero-knowledge proof against the variable cost of posting call data to L1 and the latency cost imposed on users waiting for finality.
+
+KNOWN FACTS (do not re-prove these):
+- ZK-Rollups batch many L2 transactions into a single validity proof posted to L1.
+- Generating the proof has a high fixed computational cost.
+- Posting the state diffs (call data) to L1 has a variable gas cost proportional to the number of transactions.
+- Users suffer a latency cost until the proof is posted and finalized.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly formulate the total cost function per transaction.
+- The optimization must find the optimal number of transactions N* to include in a batch.
+- You must model the arrival of transactions as a stochastic process (e.g., Poisson).
+
+FORBIDDEN APPROACHES:
+- Do not assume the fixed proving cost is zero.
+- Do not ignore the user's latency cost (time value of finality).
+- Do not assume a deterministic, constant arrival rate of transactions.
+
+Begin your proof attempt by defining the expected total cost per batch as a function of the batch size N and the arrival rate λ.

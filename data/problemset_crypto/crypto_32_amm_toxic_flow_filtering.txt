@@ -1,0 +1,18 @@
+Design and prove the efficacy of an AMM mechanism that filters toxic (informed) order flow by introducing a deterministic execution delay of Δt seconds, specifically modeling how this delay affects the profitability of latency arbitrageurs versus retail traders.
+
+KNOWN FACTS (do not re-prove these):
+- Latency arbitrageurs exploit stale AMM prices immediately after a price jump on centralized exchanges.
+- Retail (uninformed) traders are generally indifferent to small execution delays (e.g., 2 seconds).
+- A delay allows the AMM to update its price or allows LPs to withdraw liquidity before being picked off.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the arrival processes of both informed and uninformed traders.
+- The proof must quantify the reduction in Loss Versus Rebalancing (LVR) as a function of Δt.
+- You must derive the optimal delay Δt that maximizes LP returns without losing too much retail volume.
+
+FORBIDDEN APPROACHES:
+- Do not assume the external market price is continuous (latency arb relies on jumps).
+- Do not ignore the cancellation option for the informed trader during the delay.
+- Do not assume the delay completely eliminates toxic flow.
+
+Begin your proof attempt by modeling the price jump process and the probability that the external price reverts during the delay Δt.

@@ -1,0 +1,18 @@
+Determine the no-arbitrage bounds for the funding rate of a perpetual future, specifically where the underlying index is a basket of 5 illiquid spot assets with varying bid-ask spreads.
+
+KNOWN FACTS (do not re-prove these):
+- The funding rate is determined by the premium/discount of the perp relative to the index.
+- Arbitrage (cash and carry) forces the perp price towards the index.
+- Illiquidity in the spot basket prevents perfect arbitrage, creating a no-arbitrage band.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly incorporate the bid-ask spread and price impact of all 5 spot assets.
+- The proof must derive the upper and lower bounds of the funding rate where arbitrage becomes unprofitable.
+- You must account for the execution risk of legging into the 5 spot assets.
+
+FORBIDDEN APPROACHES:
+- Do not assume the spot index can be traded frictionlessly.
+- Do not ignore the margin requirements for the perpetual position.
+- Do not treat the 5 assets as having identical liquidity profiles.
+
+Begin your proof attempt by writing the cost function for simultaneously buying the perp and selling the 5 spot assets.

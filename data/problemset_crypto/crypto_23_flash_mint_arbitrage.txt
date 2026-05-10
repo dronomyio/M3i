@@ -1,0 +1,18 @@
+Determine the theoretical limits of value extraction using a flash mint (e.g., MakerDAO flash mint) to exploit a price discrepancy between a stablecoin's peg and its secondary market price, specifically accounting for the protocol's debt ceiling and the secondary market's depth.
+
+KNOWN FACTS (do not re-prove these):
+- Flash mints allow generating an arbitrary amount of a token (up to a ceiling) within a single transaction, provided it is burned at the end.
+- Exploiting a depeg requires swapping the minted token for another asset, which incurs price impact.
+- The profit is bounded by the secondary market liquidity, not the flash mint size.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the price impact function of the secondary market (e.g., a Curve stableswap invariant).
+- The optimization must find the exact flash mint amount that maximizes net profit.
+- You must account for the flash mint fee (if any) and the swap fees.
+
+FORBIDDEN APPROACHES:
+- Do not assume the secondary market has infinite liquidity at the peg price.
+- Do not ignore the debt ceiling constraint.
+- Do not assume the arbitrageur holds any initial capital.
+
+Begin your proof attempt by writing the profit function as the integral of the marginal price difference.

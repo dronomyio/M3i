@@ -1,0 +1,18 @@
+Derive the optimal routing algorithm for a DEX aggregator (e.g., 1inch) splitting a trade across N CFMM pools and M order book venues, specifically where the CFMMs have known invariant functions and the order books have a discrete set of limit orders.
+
+KNOWN FACTS (do not re-prove these):
+- Optimal routing equates the marginal price across all venues.
+- CFMMs have continuous, differentiable price impact functions.
+- Order books have step-function price impact (discrete liquidity at specific ticks).
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly handle the non-smoothness introduced by the discrete order book levels.
+- The solution must formulate the problem as a mixed-integer or convex optimization problem.
+- You must prove the convergence of the proposed routing algorithm.
+
+FORBIDDEN APPROACHES:
+- Do not approximate the order book as a continuous CFMM.
+- Do not ignore the gas cost differences between routing to a CFMM vs an order book.
+- Do not use a greedy algorithm without proving it finds the global optimum.
+
+Begin your proof attempt by setting up the objective function with the continuous CFMM terms and the discrete order book terms.

@@ -1,0 +1,1 @@
+Present a KLT del Pezzo surface in characteristic 3 with more than 7 singular points.

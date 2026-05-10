@@ -1,0 +1,18 @@
+Derive the optimal liquidity provisioning strategy for a cross-chain bridge (e.g., Stargate, Hop) managing pools across 4 different blockchains, specifically minimizing the probability of a "liquidity depletion" event on any single chain while subject to stochastic, unbalanced cross-chain transfer demand.
+
+KNOWN FACTS (do not re-prove these):
+- Cross-chain bridges maintain liquidity pools of the same asset (e.g., USDC) on multiple chains.
+- Transfer demand is often asymmetric (e.g., everyone moving from Ethereum to Arbitrum).
+- Depletion on one chain blocks transfers and requires expensive rebalancing.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the transfer demand as a multi-dimensional Poisson process with asymmetric rates.
+- The optimization must balance the cost of holding idle liquidity against the penalty of depletion.
+- You must derive the optimal dynamic fee adjustment function to incentivize rebalancing.
+
+FORBIDDEN APPROACHES:
+- Do not assume transfer demand is symmetric or perfectly mean-reverting.
+- Do not ignore the latency and gas costs of manual rebalancing by the protocol.
+- Do not treat the 4 pools independently.
+
+Begin your proof attempt by setting up the multidimensional Markov chain for the liquidity states of the 4 pools.

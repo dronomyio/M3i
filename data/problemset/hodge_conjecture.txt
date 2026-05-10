@@ -1,0 +1,1 @@
+Prove the Hodge Conjecture: Every Hodge class on a projective complex manifold is a linear combination with rational coefficients of the cohomology classes of complex subvarieties.

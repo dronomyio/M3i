@@ -1,0 +1,18 @@
+Derive the theoretical maximum extractable value from a cyclic arbitrage opportunity across 4 DEX pools using a flash loan, accounting for the specific gas cost dynamics where gas price is a convex function of the transaction complexity.
+
+KNOWN FACTS (do not re-prove these):
+- Flash loans allow uncollateralized borrowing provided the loan is repaid in the same block.
+- Cyclic arbitrage involves trading A -> B -> C -> D -> A.
+- The profitability is bounded by pool slippage, swap fees, and gas costs.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly formulate the optimization problem for the optimal flash loan size.
+- The cost function must include the convex gas cost penalty for multi-hop routing.
+- You must prove whether the optimal loan size is unique.
+
+FORBIDDEN APPROACHES:
+- Do not assume gas costs are zero or fixed regardless of the trade size.
+- Do not ignore the CFMM slippage on each of the 4 hops.
+- Do not assume the arbitrageur has infinite block space.
+
+Begin your proof attempt by writing the net profit function including the CFMM invariants and the convex gas cost.

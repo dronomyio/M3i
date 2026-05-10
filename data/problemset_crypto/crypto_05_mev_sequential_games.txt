@@ -1,0 +1,18 @@
+Solve for the Subgame Perfect Nash Equilibrium of a block-building MEV game with 3 searchers and 1 builder under partial information, specifically where searcher 1 has a latency advantage and knows the transaction tx_A, while searchers 2 and 3 only know the probability distribution of tx_A.
+
+KNOWN FACTS (do not re-prove these):
+- MEV extraction (e.g., sandwich attacks, front-running) can be modeled as an all-pay auction.
+- Searchers bid for block space by transferring value to the builder (e.g., via Coinbase transfers or gas).
+- Information asymmetry breaks the standard symmetric auction results.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the sequential nature of the bidding process due to the latency advantage.
+- The equilibrium bidding functions for searchers 2 and 3 must reflect their Bayesian updating.
+- The builder's profit maximization must be explicitly stated.
+
+FORBIDDEN APPROACHES:
+- Do not model this as a simultaneous-move game (it is sequential).
+- Do not assume complete information for all searchers.
+- Do not ignore the risk of execution failure (reverts) for the searchers.
+
+Begin your proof attempt by defining the strategy spaces and information sets for all three searchers.

@@ -1,0 +1,1 @@
+Prove the existence and smoothness of solutions to the Navier-Stokes equations in 3D for any smooth initial conditions.

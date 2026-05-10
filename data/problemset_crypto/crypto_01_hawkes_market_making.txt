@@ -1,0 +1,18 @@
+Prove the optimal market making strategy for a crypto asset on a single venue with Hawkes process order arrivals, focusing on the specific case where the base intensity μ = 0.5 and the excitation kernel is exponential with decay rate β = 2.
+
+KNOWN FACTS (do not re-prove these):
+- The Avellaneda-Stoikov framework gives the optimal spread for Poisson arrivals.
+- The Hawkes process intensity satisfies λ(t) = μ + ∫ φ(t-s) dN(s).
+- The Hamilton-Jacobi-Bellman equation governs the value function.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- The self-exciting nature of the Hawkes process must be preserved in the HJB equation.
+- The inventory risk term must account for the time-varying arrival rate.
+- The spread must remain positive at all times.
+
+FORBIDDEN APPROACHES:
+- Do not approximate the Hawkes process as a Poisson process with constant rate.
+- Do not ignore the path-dependence of the intensity.
+- Do not use the Avellaneda-Stoikov solution directly without modifying for Hawkes arrivals.
+
+Begin your proof attempt by writing the HJB equation for the value function under Hawkes arrivals.

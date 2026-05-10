@@ -1,0 +1,18 @@
+Derive the optimal rent-extraction strategy for a monopolistic L2 Rollup Sequencer facing a population of users with heterogeneous, private valuations for transaction inclusion, specifically modeling the tradeoff between extracting MEV (reordering) and extracting fee revenue (censorship/pricing).
+
+KNOWN FACTS (do not re-prove these):
+- A centralized sequencer has absolute control over transaction ordering and inclusion.
+- The sequencer can extract value via priority fees or via direct MEV (sandwiching user trades).
+- Excessive MEV extraction degrades user experience and reduces future transaction volume.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly formulate the sequencer's problem as a mechanism design / principal-agent problem.
+- The model must include a "retention function" where users leave the L2 if their extracted value exceeds a threshold.
+- You must derive the profit-maximizing balance between fee extraction and MEV extraction.
+
+FORBIDDEN APPROACHES:
+- Do not assume users have inelastic demand (they will leave if exploited too much).
+- Do not ignore the information asymmetry (the sequencer doesn't know user valuations exactly).
+- Do not treat MEV and fees as perfectly substitutable revenue streams.
+
+Begin your proof attempt by defining the user utility function and the sequencer's long-term revenue maximization objective.

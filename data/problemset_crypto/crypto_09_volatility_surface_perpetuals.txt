@@ -1,0 +1,18 @@
+Construct the arbitrage-free implied volatility surface for options on perpetual futures, focusing on the specific boundary conditions required because perpetuals have no expiration date and continuously pay a stochastic funding rate.
+
+KNOWN FACTS (do not re-prove these):
+- Standard Black-Scholes and Dupire local volatility models assume a fixed expiration date T.
+- Perpetual futures prices are martingales under the risk-neutral measure only when adjusted for the funding payments.
+- Options on perpetuals (e.g., Deribit) exhibit unique skew dynamics due to the funding rate drift.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly derive the modified Black-Scholes PDE that includes the continuous funding rate yield.
+- The boundary conditions for the local volatility calibration must reflect the lack of expiry.
+- You must ensure the surface prevents static arbitrage (no calendar spread arbitrage, no butterfly arbitrage).
+
+FORBIDDEN APPROACHES:
+- Do not apply the standard Dupire formula without modifying it for the funding rate.
+- Do not assume the funding rate is zero or deterministic.
+- Do not treat the perpetual future as a standard spot asset.
+
+Begin your proof attempt by deriving the risk-neutral dynamics of the perpetual future price including the funding rate.

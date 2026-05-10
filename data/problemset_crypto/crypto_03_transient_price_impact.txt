@@ -1,0 +1,18 @@
+Solve for the optimal execution trajectory of a large block order (1000 BTC) under transient price impact and stochastic liquidity, focusing on the specific case where the resilience function is an exponential decay G(t) = e^(-ρt) with ρ = 0.1, and the temporary impact parameter η follows a mean-reverting Ornstein-Uhlenbeck process.
+
+KNOWN FACTS (do not re-prove these):
+- The Almgren-Chriss framework assumes permanent and temporary impact, but no transient impact.
+- Transient impact models (e.g., Obizhaeva-Wang) show that impact decays over time.
+- Optimal execution under transient impact often involves "bursty" trading or oscillating rates.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly incorporate the stochastic nature of the impact parameter η(t) into the cost functional.
+- The execution rate must be allowed to be negative (i.e., buying while selling a large block) if optimal.
+- The boundary condition X(T) = 0 must be strictly enforced.
+
+FORBIDDEN APPROACHES:
+- Do not revert to the static Almgren-Chriss TWAP/VWAP solutions.
+- Do not replace the stochastic η(t) with its expectation E[η(t)] inside the optimization.
+- Do not assume the price process is a pure martingale without impact drift.
+
+Begin your proof attempt by formulating the stochastic control problem and writing the corresponding HJB equation.

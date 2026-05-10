@@ -1,0 +1,18 @@
+Solve for the optimal dynamic swap fee for a CFMM (e.g., Uniswap V3) to maximize Liquidity Provider (LP) returns, specifically where the fee is a function of the instantaneous realized volatility of the asset pair.
+
+KNOWN FACTS (do not re-prove these):
+- A fixed fee CFMM suffers from adverse selection (LVR) during high volatility periods.
+- Dynamic fees can mitigate LVR by charging higher fees when volatility is high.
+- Excessively high fees drive away uninformed (noise) traders, reducing total revenue.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the arrival rates of informed and uninformed traders as functions of the fee and volatility.
+- The optimization must maximize the net LP return (fees collected minus LVR).
+- You must derive the optimal fee function f(σ).
+
+FORBIDDEN APPROACHES:
+- Do not assume the arrival rate of uninformed traders is independent of the fee.
+- Do not use a static fee model.
+- Do not ignore the continuous-time LVR formulation.
+
+Begin your proof attempt by setting up the Hamilton-Jacobi-Bellman equation for the LP's value function with a dynamic fee control.

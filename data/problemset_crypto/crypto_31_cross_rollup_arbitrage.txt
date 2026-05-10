@@ -1,0 +1,18 @@
+Derive the optimal strategy for a cross-rollup arbitrageur exploiting price differences between an Optimistic Rollup (e.g., Arbitrum) and a ZK-Rollup (e.g., Starknet), specifically accounting for the different finality times (7 days vs. ~1 hour) and the cost of bridging capital.
+
+KNOWN FACTS (do not re-prove these):
+- Optimistic rollups have a 7-day challenge period before withdrawals are finalized on L1.
+- ZK-rollups have fast finality once the proof is verified on L1.
+- Capital locked in transit incurs an opportunity cost.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the opportunity cost of capital for the 7-day Optimistic withdrawal.
+- The optimization must determine the minimum price spread required to trigger the arbitrage.
+- You must account for the use of fast-liquidity bridges (e.g., Across) and their associated fees.
+
+FORBIDDEN APPROACHES:
+- Do not assume capital moves instantly and for free between rollups.
+- Do not ignore the interest rate / yield that could be earned on the capital.
+- Do not assume the arbitrageur has infinite capital on both chains.
+
+Begin your proof attempt by defining the net present value of the arbitrage trade including the finality delays.

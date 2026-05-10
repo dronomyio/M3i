@@ -1,0 +1,18 @@
+Solve for the optimal compounding frequency for a yield farmer receiving rewards in a volatile governance token, specifically where claiming and reinvesting incurs a fixed gas cost G, the reward rate is R per second, and the token price follows a geometric Brownian motion.
+
+KNOWN FACTS (do not re-prove these):
+- Frequent compounding increases the APY but incurs high total gas costs.
+- Infrequent compounding saves gas but loses out on exponential growth.
+- The volatility of the reward token means the value of uncompounded rewards fluctuates.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly formulate this as an impulse control problem.
+- The solution must provide the optimal time interval τ* between compounding events.
+- You must account for the correlation between the reward token price and the principal asset price.
+
+FORBIDDEN APPROACHES:
+- Do not use a deterministic, static formula without proving its optimality under stochastic prices.
+- Do not assume gas costs are zero or proportional to the reward amount.
+- Do not ignore the price volatility of the reward token.
+
+Begin your proof attempt by defining the value function and the corresponding quasi-variational inequality.

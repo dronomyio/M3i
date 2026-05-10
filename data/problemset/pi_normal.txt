@@ -1,0 +1,1 @@
+Determine if pi is a normal number (i.e., is each digit 0-9 equally frequent).

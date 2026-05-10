@@ -1,0 +1,18 @@
+Solve for the optimal transaction fee bidding strategy (base fee + priority fee) under the EIP-1559 mechanism, specifically when the network base fee follows a geometric random walk and the user has a strict deadline of T blocks to get included.
+
+KNOWN FACTS (do not re-prove these):
+- EIP-1559 separates fees into a burned base fee (algorithmic) and a priority fee (tip to miner).
+- The base fee adjusts up or down by max 12.5% per block based on the previous block's fullness.
+- Users face a tradeoff between overpaying now vs. risking higher base fees later.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly formulate this as a finite-horizon dynamic programming problem.
+- The state space must include the current base fee and the blocks remaining until T.
+- You must derive the optimal priority fee bid as a function of the state.
+
+FORBIDDEN APPROACHES:
+- Do not assume the base fee is constant or predictable.
+- Do not ignore the probability of inclusion given a specific priority fee.
+- Do not treat the problem as an infinite-horizon problem.
+
+Begin your proof attempt by defining the Bellman equation for the expected cost of inclusion by block T.

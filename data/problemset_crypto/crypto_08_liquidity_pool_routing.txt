@@ -1,0 +1,18 @@
+Derive the optimal split of a large trade across N different Constant Function Market Maker (CFMM) pools (e.g., Uniswap V2, Curve, Balancer) to minimize total price impact, focusing on the specific case where N=3 and the pools have different bonding curves: xy=k, x^3 y + x y^3 = c, and x+y=d.
+
+KNOWN FACTS (do not re-prove these):
+- Optimal routing across multiple pools requires equating the marginal price impact across all utilized pools.
+- The marginal price in a CFMM is given by the ratio of the partial derivatives of the invariant function.
+- Some pools may receive zero allocation if their initial marginal price is too poor.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly derive the marginal price function for each of the 3 specific bonding curves.
+- The solution must explicitly handle the Karush-Kuhn-Tucker (KKT) conditions for the non-negativity constraints.
+- You must prove the uniqueness of the optimal routing split.
+
+FORBIDDEN APPROACHES:
+- Do not assume the trade is small enough to ignore price impact.
+- Do not ignore the non-negativity constraints (i.e., do not route negative amounts).
+- Do not use a purely numerical optimization algorithm; derive the analytical KKT conditions.
+
+Begin your proof attempt by setting up the constrained Lagrangian optimization problem for the total cost.

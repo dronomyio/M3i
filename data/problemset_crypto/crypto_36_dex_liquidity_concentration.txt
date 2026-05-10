@@ -1,0 +1,18 @@
+Prove the theoretical limits of capital efficiency in a concentrated liquidity AMM (like Uniswap V3) compared to a central limit order book (CLOB), specifically analyzing the tradeoff between LP gamma risk and trader slippage when LPs update their ranges with a Poisson arrival rate λ.
+
+KNOWN FACTS (do not re-prove these):
+- Concentrated liquidity mimics limit orders but spreads liquidity uniformly over a range.
+- CLOBs allow exact point liquidity but require active management (high gas/latency).
+- If LPs do not update their ranges, the price moves outside the range and liquidity becomes zero.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the LP's range update process as a Poisson process.
+- The proof must quantify the expected slippage for a trader given the distribution of LP ranges.
+- You must compare this analytically to a CLOB with the same market maker update rate λ.
+
+FORBIDDEN APPROACHES:
+- Do not assume LPs update their ranges continuously and instantly.
+- Do not ignore the gas cost of updating the range.
+- Do not assume the price process is bounded within the initial range.
+
+Begin your proof attempt by defining the density function of active liquidity as a function of the price process and the update rate λ.

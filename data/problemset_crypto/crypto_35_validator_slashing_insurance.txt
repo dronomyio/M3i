@@ -1,0 +1,18 @@
+Determine the fair premium for a decentralized insurance contract covering Ethereum validator slashing risk, specifically where slashing events are correlated due to the use of majority client software (e.g., Prysm, Geth) and the penalty scales non-linearly with the number of simultaneously slashed validators.
+
+KNOWN FACTS (do not re-prove these):
+- Ethereum's anti-correlation penalty means a validator slashed alone loses ~1 ETH, but if 30% of the network is slashed simultaneously, they lose 32 ETH.
+- Validators run specific client software; a bug in a majority client causes a mass slashing event.
+- Insurance premiums must cover the expected loss plus a risk premium for tail events.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the joint probability of mass slashing using the market share of the client software.
+- The pricing model must incorporate the non-linear penalty function of the Ethereum protocol.
+- You must derive the capital requirements for the insurance pool to maintain solvency at a 99.9% confidence level.
+
+FORBIDDEN APPROACHES:
+- Do not assume slashing events are independent across validators.
+- Do not use a constant penalty amount (it must be non-linear).
+- Do not ignore the systemic risk premium.
+
+Begin your proof attempt by defining the loss function of a validator conditional on the failure of their specific client software.

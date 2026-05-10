@@ -1,0 +1,1 @@
+Determine if 10 is a solitary number.

@@ -1,0 +1,18 @@
+Derive the equilibrium pricing model for a Liquid Staking Derivative (LSD) like stETH relative to ETH, focusing on the specific case where the unstaking queue has a stochastic wait time following a Gamma distribution and the staking yield is a mean-reverting process.
+
+KNOWN FACTS (do not re-prove these):
+- stETH trades at a discount to ETH due to liquidity constraints and smart contract risk.
+- The unstaking queue length depends on the macro demand for ETH liquidity.
+- Arbitrageurs can buy discounted stETH, unstake it, and receive ETH, but must wait in the queue.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the discount as a function of the stochastic wait time and the opportunity cost of capital.
+- The pricing model must incorporate the mean-reverting staking yield.
+- You must prove the no-arbitrage bounds for the stETH/ETH exchange rate.
+
+FORBIDDEN APPROACHES:
+- Do not assume the unstaking time is deterministic or zero.
+- Do not ignore the yield earned while waiting in the queue.
+- Do not treat stETH and ETH as perfectly fungible without accounting for the time delay.
+
+Begin your proof attempt by formulating the expected present value of the arbitrageur's cash flows considering the Gamma-distributed wait time.

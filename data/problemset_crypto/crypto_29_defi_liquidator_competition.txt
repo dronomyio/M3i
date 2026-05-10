@@ -1,0 +1,18 @@
+Solve for the Nash Equilibrium in a gas auction among N liquidators competing to liquidate a single undercollateralized DeFi position (e.g., on MakerDAO), specifically where the liquidators have different latencies and different estimates of the collateral's true market value.
+
+KNOWN FACTS (do not re-prove these):
+- Liquidations are often winner-take-all (first to confirm gets the liquidation bonus).
+- Liquidators bid up the gas price (Priority Gas Auction) to win.
+- The true value of the collateral is uncertain due to market volatility.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model this as a first-price sealed-bid auction with asymmetric information.
+- The equilibrium bidding strategies must reflect the winner's curse.
+- You must derive the expected revenue for the miner/validator from this auction.
+
+FORBIDDEN APPROACHES:
+- Do not assume all liquidators value the collateral identically.
+- Do not model this as a second-price auction (it is first-price/all-pay depending on the chain).
+- Do not ignore the fixed gas cost of a failed transaction.
+
+Begin your proof attempt by defining the valuation distribution for each liquidator and formulating the Bayesian Nash Equilibrium conditions.

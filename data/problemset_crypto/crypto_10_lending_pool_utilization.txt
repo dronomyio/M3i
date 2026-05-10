@@ -1,0 +1,18 @@
+Derive the optimal interest rate curve for a DeFi lending pool (e.g., Aave, Compound) to maximize protocol revenue while maintaining a target utilization rate U*, specifically where borrower demand is a stochastic function of the borrow rate and overall market volatility.
+
+KNOWN FACTS (do not re-prove these):
+- DeFi lending pools use piecewise linear interest rate curves with a "kink" at the optimal utilization U*.
+- If utilization reaches 100%, depositors cannot withdraw their funds (liquidity crisis).
+- Borrower demand is highly correlated with crypto market volatility (demand for leverage).
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the probability of a liquidity crisis (U = 100%) as a function of the rate curve parameters.
+- The optimization must balance protocol revenue against the expected cost of a liquidity crisis.
+- The model must incorporate the stochastic elasticity of borrower demand.
+
+FORBIDDEN APPROACHES:
+- Do not assume borrower demand is deterministic or static.
+- Do not ignore the extreme non-linear cost of hitting 100% utilization.
+- Do not simply restate the existing Aave/Compound kinked curve without proving its optimality under these stochastic conditions.
+
+Begin your proof attempt by defining the stochastic differential equation for the utilization rate U(t).

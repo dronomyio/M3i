@@ -1,0 +1,1 @@
+Determine if there is a covering system with odd distinct moduli.

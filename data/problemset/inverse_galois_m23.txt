@@ -1,0 +1,1 @@
+Find a polynomial whose Galois group is the Mathieu group M23.

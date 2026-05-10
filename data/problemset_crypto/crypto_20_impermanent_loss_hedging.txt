@@ -1,0 +1,18 @@
+Solve for the optimal static options portfolio to hedge the Impermanent Loss (IL) of a Uniswap V3 concentrated liquidity position [P_a, P_b], specifically where the hedging instruments are a finite set of European calls and puts with strikes outside the [P_a, P_b] range.
+
+KNOWN FACTS (do not re-prove these):
+- Uniswap V3 IL is highly convex and resembles a short straddle payoff within the range [P_a, P_b].
+- Outside the range, the LP position value is linear (100% in one asset).
+- Static hedging involves buying options at inception and holding to expiry.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly construct the payoff function of the concentrated LP position.
+- The optimization must find the weights of the options portfolio that minimizes the variance of the hedged position.
+- You must rigorously account for the cost of the options (option premium) in the optimization.
+
+FORBIDDEN APPROACHES:
+- Do not assume a continuous continuum of strikes is available (you only have a finite set).
+- Do not use dynamic delta hedging (the problem requires a static hedge).
+- Do not ignore the boundary conditions at P_a and P_b.
+
+Begin your proof attempt by expressing the Uniswap V3 LP payoff as a portfolio of cash, spot, and a continuum of short options, then discretize.

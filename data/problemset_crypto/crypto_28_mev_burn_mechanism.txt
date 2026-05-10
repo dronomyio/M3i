@@ -1,0 +1,18 @@
+Prove the optimality and equilibrium properties of an MEV-burn mechanism (e.g., EIP-1559 style base fee for MEV), specifically where the base fee for block inclusion is dynamically adjusted based on the MEV extracted in the previous block.
+
+KNOWN FACTS (do not re-prove these):
+- MEV-burn aims to return MEV to ETH holders by burning the bids of searchers/builders.
+- A dynamic base fee requires an oracle or an on-chain measure of MEV.
+- If the base fee is too high, blocks will be empty; if too low, MEV leaks to builders.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly define the update rule for the MEV base fee.
+- The proof must show that the mechanism converges to burning a target percentage (e.g., 90%) of the true MEV.
+- You must model the strategic behavior of builders who might hide MEV to lower future base fees.
+
+FORBIDDEN APPROACHES:
+- Do not assume builders will honestly report MEV if it costs them money.
+- Do not ignore the volatility of MEV from block to block.
+- Do not use a static base fee.
+
+Begin your proof attempt by defining the builder's utility function including the dynamic base fee penalty.

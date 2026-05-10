@@ -1,0 +1,18 @@
+Prove the arbitrage bounds and optimal quoting strategy for an Options Automated Market Maker (e.g., Premia, Lyra) using a Black-Scholes based pricing curve, specifically focusing on the vulnerability to volatility arbitrage when the AMM's implied volatility updates deterministically based on pool utilization.
+
+KNOWN FACTS (do not re-prove these):
+- Options AMMs often adjust their quoted Implied Volatility (IV) mechanically based on the ratio of options bought vs. sold.
+- If the AMM IV lags the external market IV, arbitrageurs will extract value.
+- Delta hedging the AMM pool introduces path-dependent execution costs.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly model the deterministic IV update function of the AMM.
+- The proof must rigorously quantify the maximum extractable value by a volatility arbitrageur who knows the external market IV.
+- You must propose and prove a modification to the IV update function that minimizes this toxic flow.
+
+FORBIDDEN APPROACHES:
+- Do not assume the AMM can perfectly and instantly hedge its delta for free.
+- Do not ignore the convexity (gamma) risk held by the LP pool.
+- Do not assume the external market IV is constant.
+
+Begin your proof attempt by writing the differential equation for the AMM's quoted IV as a function of order flow.

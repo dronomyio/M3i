@@ -1,0 +1,1 @@
+Solve Mahler's 3/2 problem: Prove that there is no real number x such that the fractional parts of x * (3/2)^n are less than 1/2 for all positive integers n.

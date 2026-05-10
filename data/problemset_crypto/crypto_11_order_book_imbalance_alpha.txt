@@ -1,0 +1,18 @@
+Prove the predictive power of Order Book Imbalance (OBI) for short-term price movements under a fractional Brownian motion (fBm) micro-price model, specifically where the Hurst parameter H = 0.6 (persistent) and the order book is 5 levels deep.
+
+KNOWN FACTS (do not re-prove these):
+- OBI is defined as (BidVolume - AskVolume) / (BidVolume + AskVolume).
+- Empirical crypto microstructure shows OBI is highly predictive of the next tick.
+- Fractional Brownian motion models the long-memory properties of high-frequency order flow.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly link the OBI across the 5 levels to the drift term of the fBm micro-price.
+- The proof must rigorously bound the decay of the predictive alpha over time.
+- You must account for the endogenous reaction of market makers to high OBI.
+
+FORBIDDEN APPROACHES:
+- Do not use standard Brownian motion (H=0.5); you must use fBm.
+- Do not assume the order book is static after the imbalance is observed.
+- Do not ignore the depth of the book (levels 2-5).
+
+Begin your proof attempt by defining the micro-price as a function of the multi-level OBI and the fBm driving process.

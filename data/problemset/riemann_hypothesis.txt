@@ -1,0 +1,1 @@
+Prove the Riemann Hypothesis: All non-trivial zeros of the Riemann zeta function have a real part of 1/2.

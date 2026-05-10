@@ -1,0 +1,18 @@
+Prove the optimality of the Time-Weighted Average Market Maker (TWAMM) continuous execution mechanism compared to discrete TWAP execution on a standard CFMM, specifically focusing on the reduction of LVR (Loss Versus Rebalancing) and sandwich attack vulnerability.
+
+KNOWN FACTS (do not re-prove these):
+- TWAMM breaks long-term orders into infinitely many infinitely small virtual trades executed continuously between blocks.
+- Discrete TWAP on CFMMs is vulnerable to sandwich attacks by MEV bots.
+- TWAMM internalizes the arbitrage between opposing long-term orders.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly calculate the LVR for the discrete TWAP and compare it analytically to the TWAMM LVR.
+- The proof must mathematically demonstrate how continuous execution eliminates the sandwich attack profit margin.
+- You must track the slippage difference between the two methods.
+
+FORBIDDEN APPROACHES:
+- Do not use heuristic arguments; provide rigorous mathematical bounds.
+- Do not ignore the role of arbitrageurs in keeping the TWAMM pool aligned with the external market.
+- Do not assume opposing orders perfectly cancel out.
+
+Begin your proof attempt by setting up the differential equations governing the TWAMM pool reserves during continuous execution.

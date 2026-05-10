@@ -1,0 +1,18 @@
+Solve the optimal stopping problem for executing a cross-exchange statistical arbitrage trade between two highly cointegrated crypto assets (e.g., BTC and Wrapped BTC) with non-zero transaction costs, where the spread follows an Ornstein-Uhlenbeck process with mean-reversion speed κ = 5 and volatility σ = 0.02.
+
+KNOWN FACTS (do not re-prove these):
+- Statistical arbitrage relies on the mean-reversion of the spread between cointegrated assets.
+- Transaction costs create a "no-trade" region.
+- The optimal entry and exit thresholds can be found by solving a free-boundary problem.
+
+CONSTRAINTS YOU MUST MAINTAIN THROUGHOUT:
+- You must explicitly solve for both the optimal entry boundary and the optimal exit boundary.
+- The solution must incorporate the fixed (e.g., gas) and proportional (e.g., exchange fee) transaction costs.
+- You must prove the smooth pasting conditions at the boundaries.
+
+FORBIDDEN APPROACHES:
+- Do not assume zero transaction costs.
+- Do not use heuristic thresholds (e.g., 2 standard deviations) without proving optimality.
+- Do not ignore the opportunity cost of capital (discount rate).
+
+Begin your proof attempt by formulating the variational inequality for the optimal stopping problem.

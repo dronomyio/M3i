@@ -1,0 +1,1 @@
+Find a Hadamard matrix of order 668.
